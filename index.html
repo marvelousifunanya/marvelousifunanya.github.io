@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Marvelous Ifunanya | AI videos, UGC and ads</title>
+<meta name="description" content="AI videos, UGC and ads that stop the scroll. Video creator for fashion, beauty and startup brands.">
+<meta name="theme-color" content="#14142b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marvelous Ifunanya | AI videos, UGC and ads">
+<meta property="og:description" content="AI videos, UGC and ads that stop the scroll. Video creator for fashion, beauty and startup brands.">
+<meta property="og:image" content="https://marvelousifunanya.github.io/og-image.png">
+<meta property="og:url" content="https://marvelousifunanya.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="manifest" href="manifest.json">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14142b;--muted:#55557a;--soft:#8a8aa3;--line:#e6e2da;--bg:#fbf9f6;--card:#fff;--accent:#6b4cf0;--wa:#25d366;
+--glow:linear-gradient(135deg,#c9b8ff,#ffd2bd)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;overflow-x:clip;max-width:100%}
+main{overflow-x:hidden}
+body{font-family:"DM Sans",system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip;max-width:100%}
+h1,h2,h3,.brand{font-family:"Sora","DM Sans",system-ui,sans-serif;letter-spacing:-.025em}
+em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;color:var(--accent);letter-spacing:0}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+a{color:inherit}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+[hidden]{display:none!important}
+.eyebrow{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);margin-bottom:14px}
+h2{font-size:clamp(1.8rem,4.2vw,2.8rem);line-height:1.12;font-weight:700;margin-bottom:14px}
+h2 em{font-size:1.12em}
+.lead{color:var(--muted);max-width:52ch;margin-bottom:40px;font-size:1.05rem}
+section{padding:88px 0}
+
+nav{position:sticky;top:0;z-index:20;background:rgba(251,249,246,.88);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:66px;gap:16px}
+.brand{font-weight:700;font-size:1.05rem;text-decoration:none;white-space:nowrap}
+.brand span{color:var(--accent)}
+.links{display:flex;gap:24px;align-items:center;font-weight:500;font-size:.95rem}
+.links a{text-decoration:none;color:var(--muted)}
+.links a:hover{color:var(--ink)}
+.links a.pill{color:#fff}
+.btn,.pill{display:inline-block;padding:14px 28px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;transition:transform .15s,box-shadow .2s}
+.pill{padding:10px 20px;font-size:.9rem}
+.btn:hover,.pill:hover{box-shadow:0 8px 24px rgba(20,20,43,.25)}
+.btn:active{transform:scale(.97)}
+.btn.wa{background:var(--wa);color:#0b3d1e}
+.btn.ghost{background:none;color:var(--ink);border:1.5px solid var(--ink)}
+#install{border:1.5px solid var(--ink);background:none;color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-weight:700;font-size:.8rem;cursor:pointer}
+
+.hero{padding-top:72px;padding-bottom:64px;position:relative}
+.hero::before{content:"";position:absolute;right:-120px;top:-60px;width:520px;height:520px;background:var(--glow);filter:blur(90px);opacity:.55;border-radius:50%;z-index:-1}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.08;font-weight:700}
+.hero h1 em{font-size:1.15em}
+.hero p.sub{margin-top:20px;color:var(--muted);font-size:1.15rem;max-width:34ch}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.note{margin-top:22px;font-size:.9rem;color:var(--soft);font-weight:500}
+.stage{position:relative;height:520px}
+.phone{position:absolute;width:min(250px,46vw);aspect-ratio:9/16;border:7px solid var(--ink);border-radius:34px;overflow:hidden;background:#1c1c3a;box-shadow:0 30px 60px -20px rgba(20,20,43,.45);display:grid;place-items:center;color:#aaa;font-size:.85rem;text-align:center;padding:12px}
+.phone.a{left:2%;top:40px;transform:rotate(-5deg)}
+.phone.b{right:2%;top:0;transform:rotate(4deg)}
+.phone video,.vcard video{width:100%;height:100%;object-fit:cover;display:block}
+.rec{position:absolute;top:14px;left:14px;z-index:2;background:rgba(20,20,43,.75);color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.1em;padding:4px 10px;border-radius:999px}
+.rec::before{content:"● ";color:#ff4d4d}
+
+.ticker{border-block:1px solid var(--line);background:#fff;overflow:hidden;padding:16px 0}
+.track{display:flex;gap:40px;width:max-content;animation:slide 26s linear infinite;font-family:"Instrument Serif",serif;font-size:1.6rem;white-space:nowrap}
+.track span:nth-child(even){color:var(--accent);font-size:1.1rem;align-self:center}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,300px));gap:28px;justify-content:center}
+.vcard{display:block}
+.vframe{position:relative;aspect-ratio:9/16;border-radius:26px;overflow:hidden;background:#1c1c3a;display:grid;place-items:center;color:#aaa;font-weight:500;text-align:center;padding:16px}
+.vcard h3{margin-top:14px;font-size:1.05rem}
+.vcard p{color:var(--muted);font-size:.95rem}
+.vcard .no{color:var(--accent);font-weight:700;font-size:.8rem;letter-spacing:.12em}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px -18px rgba(20,20,43,.25)}
+.card .no{font-family:"Instrument Serif",serif;font-size:2.4rem;line-height:1;color:var(--accent)}
+.card h3{font-size:1.2rem;margin:14px 0 8px}
+.card p{color:var(--muted)}
+.price{font-family:"Sora",sans-serif;font-weight:700;font-size:1.3rem;margin-top:16px}
+
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.why div{padding:24px;border-radius:22px;background:var(--glow);background-blend-mode:soft-light}
+.why div{background:#f1ecff}
+.why div:nth-child(even){background:#fff1ea}
+.why h3{font-size:1.05rem;margin-bottom:8px}
+.why p{color:var(--muted);font-size:.95rem}
+
+.about{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.portrait{position:relative;aspect-ratio:4/5;border-radius:32px;overflow:hidden;background:var(--glow);display:grid;place-items:center}
+.portrait .mono{font-family:"Sora",sans-serif;font-weight:700;font-size:5rem;color:var(--ink);opacity:.85}
+.portrait{box-shadow:0 36px 70px -28px rgba(107,76,240,.55),0 0 0 8px #fff,0 0 0 9px var(--line)}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.portrait.has-photo .mono{display:none}
+.portrait.has-photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,20,43,.35),transparent 45%)}
+.tag{z-index:2;backdrop-filter:blur(10px);background:rgba(255,255,255,.82)}
+.tag{position:absolute;left:16px;bottom:16px;right:16px;background:rgba(255,255,255,.92);border-radius:18px;padding:14px 18px}
+.tag b{display:block;font-family:"Sora",sans-serif}
+.tag span{font-size:.85rem;color:var(--muted)}
+.about p{color:var(--muted);font-size:1.08rem;margin-bottom:14px;max-width:54ch}
+.socials{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.socials a{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:9px 18px;text-decoration:none;font-weight:500;font-size:.95rem}
+.socials a:hover{border-color:var(--ink)}
+
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style:none;counter-reset:s}
+.steps li{position:relative;padding-top:20px;border-top:2px solid var(--ink)}
+.steps .no{font-family:"Instrument Serif",serif;font-size:2.2rem;color:var(--accent);line-height:1}
+.steps h3{font-size:1.1rem;margin:10px 0 6px}
+.steps p{color:var(--muted)}
+
+.quotes{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+blockquote{background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px}
+blockquote p{font-family:"Instrument Serif",serif;font-size:1.5rem;line-height:1.3}
+blockquote footer{padding:14px 0 0;color:var(--muted);font-weight:700;font-size:.95rem}
+
+details{border-bottom:1px solid var(--line);padding:20px 0;max-width:760px}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:16px;font-family:"Sora",sans-serif}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:1.4rem;line-height:1;color:var(--accent)}
+details[open] summary::after{content:"–"}
+details p{color:var(--muted);margin-top:10px}
+
+.final{background:var(--ink);color:#fff;text-align:center;border-radius:36px;padding:72px 24px;position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;left:50%;top:-40%;width:560px;height:560px;transform:translateX(-50%);background:var(--glow);filter:blur(100px);opacity:.35}
+.final>*{position:relative}
+.final h2 em{color:#d9ccff}
+.final p{color:#c9c9e0}
+.final .btn{margin-top:26px}
+.final .socials{justify-content:center}
+.final .socials a{background:transparent;color:#fff;border-color:#4a4a72}
+
+footer.site{padding:44px 0 56px;text-align:center;color:var(--soft);font-size:.9rem}
+footer.site .brand{display:block;color:var(--ink);margin-bottom:6px}
+
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right,0));bottom:max(18px,env(safe-area-inset-bottom,0));z-index:30;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.fab svg{width:30px;height:30px;fill:#fff}
+
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}
+.js .reveal.in{opacity:1;transform:none}
+
+@media (max-width:860px){
+  .hero-grid,.about{grid-template-columns:1fr}
+  .hero{padding-top:44px;padding-bottom:36px}
+  .hero::before{width:300px;height:300px;right:-60px;top:-20px}
+  .stage{height:410px}
+  .cards,.quotes{grid-template-columns:1fr}
+  .why{grid-template-columns:1fr 1fr;gap:12px}
+  .why div{padding:16px;border-radius:18px}
+  .why h3{font-size:.95rem}
+  .why p{font-size:.85rem}
+  .steps{grid-template-columns:1fr 1fr;gap:20px}
+  .links a:not(.pill){display:none}
+  section{padding:40px 0}
+  .lead{margin-bottom:24px}
+  h2{margin-bottom:10px}
+  .about{gap:28px}
+  .portrait{width:100%;max-width:290px;aspect-ratio:1/1.12;margin:0 auto;border-radius:26px;box-shadow:0 24px 50px -26px rgba(107,76,240,.5),0 0 0 5px #fff,0 0 0 6px var(--line)}
+  .portrait img{object-position:50% 16%}
+  .tag{left:10px;right:10px;bottom:10px;padding:9px 14px;border-radius:14px}
+  .tag b{font-size:.9rem}
+  .tag span{font-size:.78rem}
+  .final{padding:48px 20px;border-radius:28px}
+  .card{padding:22px}
+}
+@media (max-width:480px){.steps{grid-template-columns:1fr}.stage{height:380px}.phone{width:44vw;border-width:6px;border-radius:28px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.track{animation:none}.js .reveal{opacity:1;transform:none;transition:none}.card,.btn{transition:none}}
+
+/* ===== cinematic + ui upgrade ===== */
+:root{--muted:#46466a}
+nav{background:rgba(11,11,26,.84);border-bottom-color:rgba(255,255,255,.08)}
+.brand{color:#fff}.brand span{color:#c9b8ff}
+.links a{color:#c9c9e0}.links a:hover{color:#fff}
+.links a.pill{background:#fff;color:var(--ink)}
+#install{border-color:#fff;color:#fff}
+.darkzone{position:relative;isolation:isolate;overflow:hidden;background:#0b0b1a;color:#f4f2ff}
+.darkzone::before{content:"";position:absolute;top:-8%;left:50%;width:150%;height:65%;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 0,rgba(167,139,255,.38),transparent 62%);pointer-events:none;z-index:-1}
+.darkzone::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:.08;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.darkzone h1,.darkzone h2,.darkzone h3{color:#fff}
+.darkzone em{color:#cdbcff}
+.darkzone .sub,.darkzone .lead,.darkzone .note{color:#c4c4e0}
+.darkzone .eyebrow,.darkzone .vcard .no{color:#b9a3ff}
+.darkzone .btn{background:#fff;color:var(--ink)}
+.darkzone .btn.ghost{background:none;color:#fff;border-color:rgba(255,255,255,.7)}
+.darkzone .ticker{background:transparent;border-color:rgba(255,255,255,.1);color:#fff}
+.darkzone .track span:nth-child(even){color:#a58bff}
+.darkzone .phone{border-color:#23233f;box-shadow:0 0 0 1px rgba(255,255,255,.12),0 30px 60px -20px rgba(0,0,0,.8)}
+.phone.a{animation:fa 7s ease-in-out infinite}
+.phone.b{animation:fb 8s ease-in-out infinite}
+@keyframes fa{0%,100%{transform:rotate(-5deg) translateY(0)}50%{transform:rotate(-5deg) translateY(-10px)}}
+@keyframes fb{0%,100%{transform:rotate(4deg) translateY(0)}50%{transform:rotate(4deg) translateY(-12px)}}
+.vframe{box-shadow:0 34px 70px -30px rgba(167,139,255,.55)}
+.snd{position:absolute;top:14px;right:14px;z-index:2;border:0;cursor:pointer;background:rgba(20,20,43,.78);color:#fff;font:700 .7rem "DM Sans",sans-serif;padding:5px 11px;border-radius:999px}
+.final{background:linear-gradient(135deg,#1a1442,#3b2a8c 60%,#7a4fd6)}
+.final::before{opacity:.22}
+.credit{margin-top:14px;font-size:.88rem}
+.credit a{color:var(--accent);text-decoration:none;font-weight:700}
+.sticky-cta{display:none}
+@media (max-width:860px){
+  .fab{display:none}
+  .sticky-cta{display:block;position:fixed;left:14px;right:14px;bottom:max(14px,env(safe-area-inset-bottom,0));z-index:30;text-align:center;padding:15px;border-radius:999px;background:var(--wa);color:#0b3d1e;font-weight:700;text-decoration:none;box-shadow:0 10px 26px rgba(0,0,0,.3);transition:transform .3s,opacity .3s}
+  .sticky-cta.hide{transform:translateY(130%);opacity:0;pointer-events:none}
+  body{padding-bottom:84px}
+}
+@media (prefers-reduced-motion:reduce){.phone.a,.phone.b{animation:none}}
+
+/* ===== fixes + designer card ===== */
+.darkzone .hero p.sub,.darkzone .hero .note{color:#cfcff0}
+.darkzone .fade{height:90px;margin-top:-20px;background:linear-gradient(to bottom,transparent,var(--bg))}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add("js")</script>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Marvelous<span> Ifunanya</span></a>
+    <div class="links">
+      <a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#faq">FAQ</a>
+      <button id="install" hidden>Install app</button>
+      <a class="pill" href="#contact">Work with me</a>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+  <div class="darkzone">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">AI video creator</span>
+        <h1>AI videos, UGC and ads that <em>stop the scroll.</em></h1>
+        <p class="sub">Video creator for fashion, beauty and startup brands.</p>
+        <div class="cta-row">
+          <a class="btn" href="#contact">Work with me</a>
+          <a class="btn ghost" href="#work">See my work</a>
+        </div>
+        <p class="note" id="heroNote" hidden></p>
+      </div>
+      <div class="stage" id="stage">
+        <div class="phone a">Video coming soon</div>
+        <div class="phone b">Video coming soon</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ticker" aria-hidden="true"><div class="track" id="track"></div></div>
+
+  <section id="work">
+    <div class="wrap">
+      <span class="eyebrow reveal">My work</span>
+      <h2 class="reveal">Short videos. <em>Sharp ideas.</em></h2>
+      <p class="lead reveal">Tap Sound on any video to listen.</p>
+      <div class="work-grid" id="workGrid"></div>
+    </div>
+  </section>
+
+    <div class="fade"></div>
+  </div>
+
+  <section id="services" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow reveal">Services</span>
+      <h2 class="reveal">What I <em>make</em> for you</h2>
+      <div class="cards" style="margin-top:36px">
+        <div class="card reveal"><div class="no">01</div><h3>AI videos</h3><p>Eye-catching videos made with AI tools, shaped around your brand and your message.</p><div class="price" data-price="ai" hidden></div></div>
+        <div class="card reveal"><div class="no">02</div><h3>UGC videos</h3><p>Natural, real-feeling videos that look like they came from a happy customer.</p><div class="price" data-price="ugc" hidden></div></div>
+        <div class="card reveal"><div class="no">03</div><h3>Commercial ads</h3><p>Short, polished ads made to grab attention and get people to take action.</p><div class="price" data-price="ads" hidden></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" style="padding-top:0">
+    <div class="wrap">
+      <div class="why">
+        <div class="reveal"><h3>Shaped around your brand</h3><p>Every video starts with your brand, your product and your message.</p></div>
+        <div class="reveal"><h3>Feels real</h3><p>Videos that look sharp and feel true to your brand.</p></div>
+        <div class="reveal"><h3>Agree before I start</h3><p>I share the concept and style first, so we are both happy.</p></div>
+        <div class="reveal"><h3>Ready to post</h3><p>Your finished video, ready to post or run as an ad.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap about">
+      <div class="portrait reveal" id="portrait">
+        <div class="mono">MI</div>
+        <div class="tag"><b>Marvelous Ifunanya</b><span>AI video creator</span></div>
+      </div>
+      <div class="reveal">
+        <span class="eyebrow">About me</span>
+        <h2>Hi, I’m <em>Marvelous.</em></h2>
+        <p>I create AI videos, UGC content and commercial ads for fashion, beauty and startup brands. I turn your idea into short videos that look sharp and feel true to your brand.</p>
+        <p>Tell me what you want to say, and I will help you say it on screen.</p>
+        <div class="socials" data-socials></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow reveal">How I work</span>
+      <h2 class="reveal">From brief to <em>finished video</em></h2>
+      <ol class="steps" style="margin-top:40px">
+        <li class="reveal"><div class="no">01</div><h3>Send your brief</h3><p>Tell me about your brand, your product and what you want the video to do.</p></li>
+        <li class="reveal"><div class="no">02</div><h3>Agree the idea</h3><p>I share the concept and style so we are both happy before I start.</p></li>
+        <li class="reveal"><div class="no">03</div><h3>I create it</h3><p>I make your video and send it for you to review.</p></li>
+        <li class="reveal"><div class="no">04</div><h3>Final delivery</h3><p>You get your finished video, ready to post or run as an ad.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="testimonials" hidden style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow">Kind words</span>
+      <h2>What clients <em>say</em></h2>
+      <div class="quotes" id="quotes" style="margin-top:32px"></div>
+    </div>
+  </section>
+
+  <section id="faq" style="padding-top:0">
+    <div class="wrap">
+      <span class="eyebrow reveal">FAQ</span>
+      <h2 class="reveal">A little <em>clarity</em></h2>
+      <div style="margin-top:28px">
+        <details><summary>What do you need from me?</summary><p>Your brand, your product and what you want the video to do. Send it as a brief on WhatsApp.</p></details>
+        <details><summary>Can I review the video before it is final?</summary><p>Yes. I share the concept first, then send the video for you to review before final delivery.</p></details>
+        <details><summary>What do I get at the end?</summary><p>Your finished video, ready to post or run as an ad.</p></details>
+        <details id="turnaroundQ" hidden><summary>How long does it take?</summary><p id="turnaroundA"></p></details>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="final">
+        <span class="eyebrow" style="color:#d9ccff">Let’s create</span>
+        <h2>Let’s work <em>together</em></h2>
+        <p>Send me a message and tell me about your brand.</p>
+        <p id="turnaround" hidden style="margin-top:8px"></p>
+        <a class="btn wa" data-wa href="#" target="_blank" rel="noopener">Message me on WhatsApp</a>
+        <div class="socials" data-socials style="margin-top:22px"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site"><div class="wrap"><span class="brand">Marvelous Ifunanya</span>© 2026 Marvelous Ifunanya</div></footer>
+
+<a class="sticky-cta" data-wa href="#" target="_blank" rel="noopener">Message me on WhatsApp</a>
+
+<a class="fab" data-wa href="#" target="_blank" rel="noopener" aria-label="Message me on WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.5c0 2.4.7 4.7 1.9 6.600L3 29l7.100-2.100a12.800 12.800 0 0 0 5.900 1.400c7 0 12.700-5.600 12.700-12.500S23 3 16 3zm0 23.100c-1.900 0-3.700-.5-5.300-1.500l-.4-.2-4.200 1.200 1.300-4-.3-.4a10.200 10.200 0 0 1-1.600-5.500C5.500 9.900 10.200 5.300 16 5.300s10.500 4.600 10.500 10.300S21.800 26.100 16 26.100zm5.800-7.700c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.2-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.5c.1-.2.200-.3.300-.5.100-.2.100-.4 0-.5-.1-.2-.7-1.700-1-2.300-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.100-.8.400-.3.300-1 1-1 2.500s1.100 2.900 1.200 3.100c.2.200 2.100 3.300 5.200 4.500 3.100 1.200 3.100.8 3.600.8.600-.1 1.900-.8 2.100-1.500.3-.7.300-1.400.2-1.500-.1-.2-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+/* ============ EDIT THIS BLOCK ONLY ============ */
+const CONFIG = {
+  whatsappNumber: "2347048040982",
+  whatsappMessage: "Hi Marvelous, I would like a video for my brand.",
+  instagram: "",   // full link, e.g. "https://instagram.com/yourname"
+  tiktok: "",      // full link
+  youtube: "",     // full link (optional)
+  turnaround: "",  // e.g. "Most videos are delivered in 3 to 5 days."
+  prices: { ai: "", ugc: "", ads: "" },   // e.g. "From ₦50,000". Leave all empty to hide prices.
+  photo: "marvelous.jpg",   // your photo, inside the images folder
+  workVideos: [
+    { src: "VID-20261124-WA0002.mp4", title: "AI UGC video", tag: "UGC" },
+    { src: "VID-20261124-WA0004.mp4", title: "AI ad", tag: "Commercial ad" }
+  ],
+  testimonials: [] // e.g. [{ quote: "Great work.", name: "Client name, Brand" }]
+};
+/* ============================================== */
+
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const esc = t => String(t).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+// Ticker
+const words = ["AI videos","UGC videos","Commercial ads","Fashion","Beauty","Startups"];
+const run = words.map(w => `<span>${w}</span><span>✦</span>`).join("");
+$("#track").innerHTML = run + run + run + run;
+
+// WhatsApp
+const num = CONFIG.whatsappNumber.replace(/\D/g, "");
+const waHref = num ? `https://wa.me/${num}?text=${encodeURIComponent(CONFIG.whatsappMessage)}` : "";
+$$("[data-wa]").forEach(a => {
+  if (waHref) a.href = waHref;
+  else if (a.classList.contains("fab") || a.classList.contains("sticky-cta")) a.hidden = true;
+  else { a.href = "#contact"; a.removeAttribute("target"); }
+});
+
+// Socials
+const socials = [["Instagram", CONFIG.instagram], ["TikTok", CONFIG.tiktok], ["YouTube", CONFIG.youtube]].filter(s => s[1]);
+$$("[data-socials]").forEach(b => {
+  if (!socials.length) { b.hidden = true; return; }
+  b.innerHTML = socials.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${n}</a>`).join("");
+});
+
+// Turnaround
+if (CONFIG.turnaround) {
+  $("#turnaround").textContent = CONFIG.turnaround; $("#turnaround").hidden = false;
+  $("#turnaroundA").textContent = CONFIG.turnaround; $("#turnaroundQ").hidden = false;
+  $("#heroNote").textContent = CONFIG.turnaround; $("#heroNote").hidden = false;
+}
+
+// Prices
+const p = CONFIG.prices;
+if (p.ai || p.ugc || p.ads) {
+  $$("[data-price]").forEach(el => { el.textContent = p[el.dataset.price] || "Message for a quote"; el.hidden = false; });
+}
+
+// Photo
+if (CONFIG.photo) {
+  $("#portrait").classList.add("has-photo");
+  $("#portrait").insertAdjacentHTML("afterbegin", `<img src="${esc(CONFIG.photo)}" alt="Marvelous Ifunanya">`);
+}
+
+// Videos
+const vids = CONFIG.workVideos;
+if (vids.length) {
+  $("#stage").innerHTML = vids.slice(0, 2).map((v, i) =>
+    `<div class="phone ${i ? "b" : "a"}"><video src="${esc(v.src)}#t=0.1" autoplay muted loop playsinline preload="metadata"></video></div>`).join("");
+  $("#workGrid").innerHTML = vids.map((v, i) =>
+    `<div class="vcard reveal"><div class="vframe"><span class="rec">REC 00:00</span><button class="snd" type="button">Sound off</button><video src="${esc(v.src)}#t=0.1" muted loop controls playsinline preload="metadata"></video></div>
+     <div style="margin-top:14px"><span class="no">0${i + 1} / ${esc(v.tag || "")}</span><h3 style="margin-top:2px">${esc(v.title)}</h3></div></div>`).join("");
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const vio = new IntersectionObserver(es => es.forEach(e => { if (calm) return; e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause(); }), { threshold: .6 });
+  $$(".vcard video").forEach(v => {
+    const f = v.parentElement, rec = $(".rec", f), b = $(".snd", f);
+    v.addEventListener("timeupdate", () => { const t = v.currentTime | 0; rec.textContent = "REC " + String(t / 60 | 0).padStart(2, "0") + ":" + String(t % 60).padStart(2, "0"); });
+    b.addEventListener("click", () => { v.muted = !v.muted; });
+    v.addEventListener("volumechange", () => { b.textContent = v.muted ? "Sound off" : "Sound on"; });
+    vio.observe(v);
+  });
+} else {
+  $("#workGrid").innerHTML = '<div class="vcard"><div class="vframe">Video coming soon</div></div>';
+}
+
+// Testimonials
+if (CONFIG.testimonials.length) {
+  $("#quotes").innerHTML = CONFIG.testimonials.map(t => `<blockquote><p>“${esc(t.quote)}”</p><footer>${esc(t.name)}</footer></blockquote>`).join("");
+  $("#testimonials").hidden = false;
+}
+
+// Scroll reveal
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 }) : null;
+$$(".reveal").forEach(el => {
+  const sibs = [...el.parentElement.children].filter(c => c.classList.contains("reveal"));
+  el.style.transitionDelay = (sibs.indexOf(el) * 0.09) + "s";
+  io ? io.observe(el) : el.classList.add("in");
+});
+
+// Sticky WhatsApp bar hides when the contact block is in view
+const sc = $(".sticky-cta"), ct = $("#contact");
+if (sc && ct && "IntersectionObserver" in window) new IntersectionObserver(es => es.forEach(e => sc.classList.toggle("hide", e.isIntersecting)), { threshold: .2 }).observe(ct);
+
+
+// Install as app + offline
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) navigator.serviceWorker.register("sw.js").catch(() => {});
+let deferred;
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferred = e; $("#install").hidden = false; });
+$("#install").addEventListener("click", async () => { if (!deferred) return; deferred.prompt(); await deferred.userChoice; deferred = null; $("#install").hidden = true; });
+window.addEventListener("appinstalled", () => { $("#install").hidden = true; });
+</script>
+</body>
+</html>
